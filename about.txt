@@ -1,3 +1,4 @@
 I am Harini P, an aspiring Electronics and Communication Engineer currently pursuing my BE with a CGPA of 8.12.
 I have a strong foundation in circuit design, embedded systems, and wireless communication.
 I am also skilled in frontend development using HTML, CSS, and JavaScript.
+I completed my final year project in Antenna domain.
